@@ -1,0 +1,12 @@
+<div class="mt-8">
+  @for (enlace of enlaces; track enlace.id) {
+    <app-boton-enlace
+      [titulo]="enlace.titulo"
+      [url]="enlace.url"
+      [icono]="enlace.icono"
+      [descargar]="enlace.id === 4"
+    >
+      <!-- Solo el CV fuerza descarga -->
+    </app-boton-enlace>
+  }
+</div>
